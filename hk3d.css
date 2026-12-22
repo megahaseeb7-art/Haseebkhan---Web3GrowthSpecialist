@@ -1,0 +1,71 @@
+/* hk3d.css: layout and card effects for the 3D layer.
+   Everything is scoped to html.hk3d, so the original design is untouched when 3D is off. */
+.hk-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity .5s ease}
+.hk3d-live .hk-canvas{opacity:1}
+.hk-shape{display:none}
+.hk3d .hk-shape{display:block;width:100%;height:280px;pointer-events:none}
+
+/* The photo, badge and coins are drawn in 3D; the originals stay in place for links and screen readers */
+.hk3d-live .frame{background:none;box-shadow:none}
+.hk3d-live .frame-in,.hk3d-live .badge{opacity:0}
+.hk3d-live .coin3d>*{visibility:hidden}
+.hk3d-live .coin3d::after{display:none}
+
+/* Headline words swing up on load */
+.hk-w{display:inline-block;transform-origin:50% 100%}
+.hk3d .hk-w{animation:hk-word .95s cubic-bezier(.2,.85,.25,1) backwards;animation-delay:calc(var(--i)*70ms + 80ms)}
+@keyframes hk-word{from{opacity:0;transform:perspective(700px) translateY(60%) rotateX(-80deg)}}
+
+/* Section headings: text on the left, 3D shape on the right */
+.hk3d .hk-head{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:1fr auto auto auto 1fr;gap:0 40px;align-items:center;margin-bottom:26px}
+.hk3d .hk-head>*{grid-column:1}
+.hk3d .hk-head>:nth-child(1){grid-row:2}
+.hk3d .hk-head>:nth-child(2){grid-row:3}
+.hk3d .hk-head>:nth-child(3){grid-row:4}
+.hk3d .hk-head>.hk-shape{grid-column:2;grid-row:1/-1}
+.hk3d .hk-head>.sec-sub{margin-top:16px}
+
+/* Gold shine that follows the cursor on tilting cards */
+.hk-tilt{position:relative}
+.hk3d .hk-tilt::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s ease;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(244,196,48,.2),transparent 65%)}
+@media (hover:hover){.hk3d .hk-tilt:hover::before{opacity:1}
+  .hk3d .hk-tilt:hover{box-shadow:0 26px 50px -18px rgba(0,0,0,.6),0 0 34px rgba(201,162,39,.14)}}
+
+@media (max-width:760px){
+  .hk3d .hk-shape{height:170px}
+  .hk3d .hk-head{grid-template-columns:minmax(0,1fr) 150px;grid-template-rows:auto;column-gap:14px}
+  .hk3d .hk-head>div:first-child{grid-row:1/3}
+  .hk3d .hk-head>:nth-child(1):not(div){grid-row:1;align-self:end}
+  .hk3d .hk-head>:nth-child(2){grid-row:2;align-self:start}
+  .hk3d .hk-head>:nth-child(1):is(h2){grid-row:1/3;align-self:center}
+  .hk3d .hk-head>p:nth-child(n){grid-column:1/-1;grid-row:3}
+  .hk3d .hk-head>.hk-shape{grid-column:2;grid-row:1/3}
+}
+@media (prefers-reduced-motion:reduce){.hk-canvas{display:none}}
+
+/* ---------- Portfolio site ---------- */
+@media (min-width:881px){
+  .hk3d section.hero{min-height:calc(100vh - 74px);min-height:calc(100svh - 74px);align-items:center}
+  .hk3d section.hero:has(>.hero-grid){display:flex}
+  .hk3d .hero>.hero-grid{width:100%}
+}
+@media (min-width:1100px){
+  .hk3d .frame{width:370px}
+  .hk3d .hero-grid h1{font-size:clamp(3.3rem,5.3vw,4.9rem)}
+}
+.hk3d .stats-grid{padding:0;width:calc(100% - 56px);max-width:calc(var(--maxw) - 56px)}
+@media (min-width:760px){.hk3d .cases{scroll-snap-type:none}}
+.hk3d .sec{overflow-x:clip}
+.hk3d .logo-row{transform:perspective(800px) rotateX(16deg) rotateY(-4deg)}
+.hk3d .logo-row+.logo-row{transform:perspective(800px) rotateX(-16deg) rotateY(-4deg)}
+.hk3d .contact .hk-shape{height:380px;margin-bottom:10px}
+@media (max-width:760px){.hk3d .contact .hk-shape{height:270px}}
+
+@media (max-width:430px){.hk3d .nav-cta{white-space:nowrap;margin-left:0}}
+
+/* ---------- Mini site ---------- */
+@media (min-width:1300px){.hk3d .hero:has(>.hero-text){grid-template-columns:minmax(0,1fr) 420px;margin-right:-110px}}
+.bg-glow~.hk-canvas,.hk-canvas:has(~.bg-glow){z-index:-1}
+.hk3d-live section.contact:has(.visual){background:radial-gradient(500px 300px at 100% 0%,rgba(201,162,39,.16),transparent 70%)}
+.hk3d .hk-head .section-intro{margin-bottom:0;margin-top:8px}
