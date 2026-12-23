@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOL &amp; Creator Stats | Haseebkhan Web3 Growth Portfolio</title>
+<meta property="og:title" content="KOL &amp; Creator Stats | Haseebkhan Web3 Growth Portfolio">
+<meta property="og:site_name" content="Haseebkhan Web3 Growth Portfolio">
+<meta property="og:description" content="Results from 4 Web3 launches: the KOLs used, the community collabs and the launch tweet stats. Plus the 129 creators on X I work with.">
+<meta property="og:type" content="website">
+<meta name="description" content="Results from 4 Web3 launches: the KOLs used, the community collabs and the launch tweet stats. Plus the 129 creators on X I work with.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0805">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0805'/%3E%3Cpath d='M20 16v32M44 16v32M20 32h24' stroke='%23c9a227' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same black and gold as the portfolio: Anton for display, Space Grotesk for the rest. One dark palette in both themes. */
+:root{color-scheme:dark;--bg:#0a0805;--panel:#1c150b;--ink:#f6f1e6;--dim:#b3a98f;--gold:#c9a227;--bright:#f4c430;--line:rgba(201,162,39,.28);--on:#120d05;--gut:clamp(16px,3.4vw,56px);--disp:Anton,Impact,sans-serif}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--hk-bar) + 14px)}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.5 "Space Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:96px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.2em}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05}
+:focus-visible{outline:2px solid var(--bright);outline-offset:3px}
+::selection{background:var(--gold);color:var(--on)}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 18px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-weight:600;line-height:1.15;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--bright)}
+.btn.gold,.btn[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--on)}
+.btn.gold:hover{background:var(--bright)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.av{display:grid;place-items:center;aspect-ratio:1;background:var(--panel) url(assets/kol-stats/creators.webp) 0 0/1200% 1200%;font-family:var(--disp);color:var(--gold);line-height:1;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="assets/site/nav.css">
+</head>
+<body>
+<script src="assets/site/nav.js" data-page="kol-stats"></script>
+
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:10px var(--gut)}
+.top b{font-weight:700}
+.top nav{display:flex;flex-wrap:wrap;gap:0 22px}
+.top a{color:var(--dim);text-decoration:none;padding:10px 0}.top a:hover{color:var(--ink)}
+.wall{display:grid;grid-template-columns:repeat(13,minmax(0,1fr))}
+.wall .av{background-image:url(assets/kol-stats/creators-gold.webp);font-size:clamp(13px,2vw,26px);cursor:pointer}
+.wall .av:hover,.wall .av.in{background-image:url(assets/kol-stats/creators.webp)}
+.wall .av.in{box-shadow:inset 0 0 0 2px var(--bright)}
+.wall .num{display:grid;place-items:center;background:var(--gold);color:var(--on);font:400 clamp(16px,2.4vw,40px)/1 var(--disp)}
+@media(min-width:600px){.wall{grid-template-columns:repeat(22,minmax(0,1fr))}.wall .num{grid-column:span 3}}
+@media(min-width:1060px){.wall{grid-template-columns:repeat(26,minmax(0,1fr))}.wall .num{grid-column:auto}}
+.intro{display:grid;gap:18px 48px;padding:clamp(26px,3.6vw,48px) var(--gut) clamp(24px,3vw,40px)}
+.intro h1{font-size:clamp(2.5rem,5.4vw,4.6rem);text-wrap:balance}
+.intro h1 b{font-weight:400}
+.intro p{max-width:34em;color:var(--dim);font-size:1.08rem;margin-bottom:18px}
+@media(min-width:900px){.intro{grid-template-columns:1.15fr 1fr;align-items:end}}
+</style>
+<div class="wall" id="wall" aria-hidden="true"></div>
+<section class="intro">
+  <h1><span><b id="nP">4</b> client launches,</span> <span><b id="nK">105</b> KOL posts,</span> <span><b id="nC">586</b> collabs</span></h1>
+  <div>
+    <p>These are the campaigns I ran for the projects below. Open any one to see every KOL who posted, every community we partnered with and what each post did.</p>
+    <div class="row"><a class="btn gold" href="#results">See client results</a><a class="btn" href="#list">See the creators</a><a class="btn" href="https://calendly.com/haseebsiddiqi480/30min" target="_blank" rel="noopener">Book a 30-min call</a></div>
+  </div>
+</section>
+
+<style>
+.res{background:var(--panel);padding:clamp(32px,4.4vw,64px) var(--gut)}
+.res h2,.lead h2{font-size:clamp(2.2rem,4vw,3.4rem)}
+.proj{display:grid;gap:20px 40px;padding:clamp(24px,2.6vw,36px) 0;border-top:1px solid var(--line)}
+.res .tot2{margin:12px 0 24px;color:var(--dim);max-width:44em}
+.who{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 16px;align-items:start}
+.who img{width:60px;height:60px;border-radius:8px;display:block}
+.who h3{font-size:1.8rem}.who h3 a{text-decoration:none}.who h3 a:hover{color:var(--bright)}
+.who p{color:var(--dim);margin-top:6px;max-width:32em}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+@media(min-width:560px){.nums{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nums div,.tots div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.nums dt,.tots dt{color:var(--dim);line-height:1.3}
+.nums dd{font:400 clamp(1.9rem,2.9vw,2.7rem)/1.15 var(--disp);color:var(--bright)}
+.faces{display:flex;flex-wrap:wrap;gap:4px}
+.faces .av{width:36px;border-radius:4px;font-size:17px;background-image:url(assets/kol-stats/creators-gold.webp)}
+.faces .av{background-color:var(--bg)}
+.intro h1 span{white-space:nowrap}
+.faces .av:hover{background-image:url(assets/kol-stats/creators.webp)}
+.go{justify-self:start}
+@media(min-width:1000px){.proj{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) auto;align-items:center}.faces{grid-column:1/3}.go{grid-row:1;grid-column:3}}
+.old{padding:clamp(32px,4.4vw,64px) var(--gut)}
+.old h2{font-size:clamp(1.8rem,2.9vw,2.4rem);margin-bottom:16px}
+.old table{width:100%;border-collapse:collapse;text-align:left}
+.old th,.old td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}
+.old thead th{color:var(--dim);font-weight:500;padding-block:0 10px}
+.old td:last-child{color:var(--dim)}
+.lead{padding:clamp(32px,4.4vw,64px) var(--gut) 24px;border-top:1px solid var(--line)}
+.lead p{color:var(--dim);max-width:36em;margin-top:10px}
+</style>
+<section class="res" id="results">
+  <h2>Client results</h2>
+  <p class="tot2" id="tot2"></p>
+  <div id="projects"></div>
+</section>
+<section class="old">
+  <h2>Earlier launches</h2>
+  <table>
+    <thead><tr><th scope="col">Project</th><th scope="col">KOLs</th><th scope="col">Collabs</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Titan Exchange</th><td>50–60</td><td>150+</td><td>309.8K views on the waitlist tweet</td></tr>
+      <tr><th scope="row">Pixelmon</th><td>1,000+</td><td>300+</td><td>$MON presale sold out in 24 hours</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<style>
+.tools{position:sticky;top:var(--hk-bar);z-index:3;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:12px var(--gut);background:var(--bg);border-block:1px solid var(--line)}
+.tools input{flex:1 1 220px;max-width:340px;min-height:46px;padding:8px 14px;border:1px solid var(--line);border-radius:4px;background:var(--panel);font-size:16px}
+.tools input::placeholder{color:var(--dim);opacity:1}
+#found{color:var(--dim);margin-left:auto;white-space:nowrap}
+.flat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,268px),1fr));gap:4px 28px;padding:clamp(20px,2.6vw,36px) var(--gut) clamp(28px,3.4vw,48px)}
+.one{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:7px 0}
+.one .av{border-radius:4px;font-size:24px}
+.one a{overflow-wrap:anywhere;line-height:1.25;text-decoration-color:var(--line)}
+.one a:hover{color:var(--bright)}
+.one span{display:block;color:var(--dim);line-height:1.3}
+.one .btn{min-width:78px;min-height:44px;padding-inline:12px}
+.none{padding:56px var(--gut);font-size:1.1rem}.none .btn{margin-top:14px}
+</style>
+<main id="list">
+  <div class="lead"><h2>129 creators on X</h2><p>Add the creators you want to your shortlist, then send it to me on Telegram. I’ll reply with availability and a quote.</p></div>
+  <div class="tools">
+    <label class="sr" for="q">Search by handle or name</label>
+    <input id="q" type="search" placeholder="Search a handle" autocomplete="off" spellcheck="false">
+    <p id="found" aria-live="polite"></p>
+  </div>
+  <div class="flat" id="all"></div>
+  <div class="none" id="none" hidden><p>No creator matches that search.</p><button class="btn" id="reset" type="button">Show all creators</button></div>
+</main>
+
+<style>
+footer{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end;padding:clamp(32px,5vw,64px) var(--gut)}
+footer h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:8px}
+footer p{color:var(--dim);max-width:38em}
+.bar{position:fixed;inset:auto 0 0;z-index:4;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:12px var(--gut) calc(12px + env(safe-area-inset-bottom,0px));background:var(--gold);color:var(--on)}
+.bar p{font-weight:600}.bar strong{font:400 1.7rem/1.1 var(--disp);margin-right:10px}
+@media(max-width:600px){.bar{flex-wrap:nowrap}.bar p{line-height:1.2}.bar strong{display:block;font-size:1.35rem}.bar .btn{flex:none}}
+.bar .btn{background:var(--on);border-color:var(--on);color:var(--ink)}
+dialog{margin:auto;width:min(620px,calc(100vw - 24px));max-height:88vh;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.dlg{display:grid;gap:16px;padding:clamp(18px,4vw,30px)}
+.dlg h2{font-size:2.2rem}
+.dlg ul{list-style:none;padding:0;border-bottom:1px solid var(--line)}
+.dlg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding:4px 0}
+.dlg li span{overflow-wrap:anywhere;line-height:1.3}.dlg li small{display:block;color:var(--dim);font-size:.9rem}
+.dlg li button{width:44px;height:44px;border:0;background:none;color:var(--dim);font-size:1.5rem;line-height:1;cursor:pointer}
+.dlg>.row{position:sticky;bottom:0;background:var(--bg);padding-block:12px;margin-bottom:-12px}
+.dlg li button:hover{color:var(--ink)}
+.note{color:var(--dim)}
+</style>
+<footer>
+  <div><h2>Not sure who to pick?</h2><p>Tell me what you’re launching and your budget, and I’ll suggest a list.</p></div>
+  <div class="row"><a class="btn gold" href="https://t.me/haseebkhan99" target="_blank" rel="noopener">Message on Telegram</a><a class="btn" href="https://calendly.com/haseebsiddiqi480/30min" target="_blank" rel="noopener">Book a 30-min call</a></div>
+</footer>
+<div class="bar" id="bar" hidden><p aria-live="polite"><strong id="barN"></strong><span>on your shortlist</span></p><button class="btn" id="open" type="button">Review shortlist</button></div>
+<dialog id="dlg" aria-labelledby="dT"><div class="dlg">
+  <h2 id="dT">Your shortlist</h2>
+  <ul id="picked"></ul>
+  <p class="note">I’ll send you a quote for this list on Telegram.</p>
+  <div class="row"><a class="btn gold" id="send" target="_blank" rel="noopener">Send on Telegram</a><button class="btn" id="copy" type="button">Copy list</button><button class="btn" id="clear" type="button">Clear</button><button class="btn" id="close" type="button">Close</button></div>
+</div></dialog>
+
+<script src="assets/kol-stats/creators.js"></script>
+<script src="assets/kol-stats/projects.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const all=CREATORS.map(([h,n],i)=>({h,n:n||h,i}));
+const by=Object.fromEntries(all.map(c=>[c.h,c]));
+const av=(c,x='')=>{const no=NO_PIC.includes(c.h);return `<span class="av" ${x} style="${no?'background-image:none':`background-position:${c.i%12/11*100}% ${Math.floor(c.i/12)/11*100}%`}">${no?c.n.replace(/[^a-z0-9]/gi,'')[0].toUpperCase():''}</span>`};
+const link=c=>`<a href="https://x.com/${c.h}" target="_blank" rel="noopener">@${c.h}</a>`;
+let q='',picks=new Set();
+try{picks=new Set(JSON.parse(localStorage.getItem('hk-shortlist')||'[]').filter(h=>by[h]))}catch(e){}
+
+$('wall').innerHTML=all.map(c=>av(c,`data-w="${c.h}" title="@${c.h}"`)).join('')+'<span class="num" id="num"></span>';
+/* Client results, all from projects.js */
+const low=Object.fromEntries(all.map(c=>[c.h.toLowerCase(),c]));
+$('nP').textContent=PROJECTS.length;$('nK').textContent=PROJECTS.reduce((n,p)=>n+p.kols.length,0);$('nC').textContent=PROJECTS.reduce((n,p)=>n+p.communities.length,0);
+{const L=PROJECTS.reduce((n,p)=>n+toNumber(p.tweet.views),0),K=PROJECTS.reduce((n,p)=>n+p.totals[0],0);$('tot2').textContent=`The ${PROJECTS.length} launch tweets got ${shortNumber(L)} views and the KOL posts added ${shortNumber(K)} more. Checked ${STATS_DATE}.`}
+$('projects').innerHTML=PROJECTS.map(p=>`<article class="proj"><div class="who"><img src="${p.logo}" alt="" width="60" height="60"><div><h3><a href="${p.id}.html">${p.name}</a></h3><p>${p.about}</p></div></div>
+<dl class="nums"><div><dt>KOLs used</dt><dd>${p.kols.length}</dd></div><div><dt>Collabs done</dt><dd>${p.communities.length}</dd></div><div><dt>Launch tweet views</dt><dd>${p.tweet.views}</dd></div>${p.withStats.length?`<div><dt>KOL post views</dt><dd>${shortNumber(p.totals[0])}</dd></div>`:''}</dl>
+<a class="btn gold go" href="${p.id}.html" aria-label="Check the stats for ${p.name}">Check the stats</a>
+<div class="faces" aria-hidden="true">${p.kols.map(k=>{const c=low[k.h.toLowerCase()];return c?av(c,`title="@${k.h}"`):`<span class="av" title="@${k.h}" style="background-image:none">${k.h.replace(/[^a-z]/gi,'')[0].toUpperCase()}</span>`}).join('')}</div></article>`).join('');
+$('all').innerHTML=all.map(c=>`<div class="one" data-c="${c.h}">${av(c,'aria-hidden="true"')}<div>${link(c)}${c.n!==c.h?`<span>${c.n}</span>`:''}</div><button class="btn" type="button" data-k="${c.h}" aria-label="Add @${c.h}"></button></div>`).join('');
+
+const filter=()=>{let n=0;const s=q.trim().toLowerCase().replace(/^(https?:\/\/)?((www\.)?(x|twitter)\.com\/)?@?/,'');
+  document.querySelectorAll('[data-c]').forEach(e=>{const c=by[e.dataset.c],ok=c.h.toLowerCase().includes(s)||c.n.toLowerCase().includes(s);e.hidden=!ok;n+=ok});
+  $('found').textContent=n===all.length?`${n} creators`:`${n} of ${all.length} creators`;$('none').hidden=n>0};
+const msg=()=>`Hi Haseeb, here’s my creator shortlist:\n\n${[...picks].map(h=>'@'+h).join('\n')}\n\nCan you send me a quote?`;
+const paint=()=>{const n=picks.size;
+  document.querySelectorAll('[data-k]').forEach(b=>{const on=picks.has(b.dataset.k);b.setAttribute('aria-pressed',on);b.textContent=on?'Added':'Add'});
+  document.querySelectorAll('[data-w]').forEach(e=>e.classList.toggle('in',picks.has(e.dataset.w)));
+  $('num').textContent=n||'+';$('bar').hidden=!n;$('barN').textContent=`${n} creator${n===1?'':'s'}`;
+  $('picked').innerHTML=[...picks].map(h=>`<li><span>@${h}</span><button type="button" data-x="${h}" aria-label="Remove @${h}">×</button></li>`).join('');
+  $('send').href='https://t.me/haseebkhan99?text='+encodeURIComponent(msg());
+  if(!n&&$('dlg').open)$('dlg').close();
+  try{localStorage.setItem('hk-shortlist',JSON.stringify([...picks]))}catch(e){}};
+const flip=h=>{picks.has(h)?picks.delete(h):picks.add(h);paint()};
+
+document.addEventListener('click',e=>{for(const s of ['k','x','w']){const b=e.target.closest(`[data-${s}]`);if(b)return flip(b.dataset[s])}});
+$('q').addEventListener('input',e=>{q=e.target.value;filter()});
+$('reset').onclick=()=>{q=$('q').value='';filter()};
+$('open').onclick=()=>$('dlg').showModal();
+$('close').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('clear').onclick=()=>{picks.clear();paint()};
+$('copy').onclick=async()=>{let t='Copied';try{await navigator.clipboard.writeText(msg())}catch(e){t='Couldn’t copy, use Telegram'}$('copy').textContent=t;setTimeout(()=>$('copy').textContent='Copy list',1800)};
+filter();paint();
+}
+</script>
+</body>
+</html>
