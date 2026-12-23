@@ -8,7 +8,7 @@
 const STATS_DATE = 'Dec 23, 2026';   // when the numbers were last checked, shown on every page
 const PROJECTS = [
 {
-  id: 'poise-finance', name: 'Poise Finance', x: 'PoiseFinance', logo: 'assets/kol-stats/logo-poise.png',
+  id: 'poise-finance', name: 'Poise Finance', x: 'PoiseFinance', logo: 'logo-poise.png',
   about: 'Poise Engine launch on Solana, with community collabs and KOL quote tweets around the reveal.',
   tweet: { id: '2106083669291286971', views: '248.9K', likes: '1.5K', reposts: '1.2K', replies: '930', bookmarks: '120' },
   results: [],
@@ -54,7 +54,7 @@ alliancealphaa ekoweb3 bttrflyvlly sup_foundation Whispers_Web3 wearenovalabs di
 ExtraordinalBTC saviorsweb3 ApeironNFT Theinn3rside DECIPH3R_`
 },
 {
-  id: 'vertical', name: 'Vertical', x: 'VerticalPropX', logo: 'assets/kol-stats/logo-vertical.png',
+  id: 'vertical', name: 'Vertical', x: 'VerticalPropX', logo: 'logo-vertical.png',
   about: 'Prop firm product launch, with community collabs and KOL quote tweets from launch day on.',
   tweet: { id: '2102069839607062863', views: '136.2K', likes: '1.2K', reposts: '741', replies: '685', bookmarks: '121' },
   resultsTitle: 'After launch',
@@ -105,7 +105,7 @@ CapitalAlphaa ChessyMints Alph4Zer0 word4zz_ extontool acrossweb3 JigenLabs wale
 PastelAlpha`
 },
 {
-  id: 'nodiens', name: 'Nodiens', x: 'nodiens', logo: 'assets/kol-stats/logo-nodiens.png',
+  id: 'nodiens', name: 'Nodiens', x: 'nodiens', logo: 'logo-nodiens.png',
   about: 'Free mint campaign for a market intelligence app covering signals, risk and sentiment.',
   tweet: { id: '2016903924960080260', views: '62.1K', likes: '1.4K', reposts: '332', replies: '516', bookmarks: '47' },
   resultsTitle: 'Campaign results',
@@ -186,7 +186,7 @@ aether_ca monadverse FogoNFT PytheniansNFT BITMEN_ ApeironNFT MiratashiNFT Richa
 GuarEmperor DTRXBT ppuffins moca_network chameleontravel neuraadnd waleswoosh Vanguardabs Seedify_Gaming SeedworldMeta`
 },
 {
-  id: 'no-sell-dao', name: 'No Sell DAO', x: 'noselldao', logo: 'assets/kol-stats/logo-noselldao.png',
+  id: 'no-sell-dao', name: 'No Sell DAO', x: 'noselldao', logo: 'logo-noselldao.png',
   about: 'Launch campaign for the No Sell DAO arcade, with community collabs and KOL quote tweets.',
   tweet: { id: '2120929858582892803', views: '17.3K', likes: '378', reposts: '127', replies: '497', bookmarks: '17' },
   results: [],

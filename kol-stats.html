@@ -31,13 +31,13 @@ h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05}
 .btn.gold,.btn[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--on)}
 .btn.gold:hover{background:var(--bright)}
 .row{display:flex;flex-wrap:wrap;gap:10px}
-.av{display:grid;place-items:center;aspect-ratio:1;background:var(--panel) url(assets/kol-stats/creators.webp) 0 0/1200% 1200%;font-family:var(--disp);color:var(--gold);line-height:1;overflow:hidden}
+.av{display:grid;place-items:center;aspect-ratio:1;background:var(--panel) url(creators.webp) 0 0/1200% 1200%;font-family:var(--disp);color:var(--gold);line-height:1;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="assets/site/nav.css">
+<link rel="stylesheet" href="nav.css">
 </head>
 <body>
-<script src="assets/site/nav.js" data-page="kol-stats"></script>
+<script src="nav.js" data-page="kol-stats"></script>
 
 <style>
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:10px var(--gut)}
@@ -45,8 +45,8 @@ h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05}
 .top nav{display:flex;flex-wrap:wrap;gap:0 22px}
 .top a{color:var(--dim);text-decoration:none;padding:10px 0}.top a:hover{color:var(--ink)}
 .wall{display:grid;grid-template-columns:repeat(13,minmax(0,1fr))}
-.wall .av{background-image:url(assets/kol-stats/creators-gold.webp);font-size:clamp(13px,2vw,26px);cursor:pointer}
-.wall .av:hover,.wall .av.in{background-image:url(assets/kol-stats/creators.webp)}
+.wall .av{background-image:url(creators-gold.webp);font-size:clamp(13px,2vw,26px);cursor:pointer}
+.wall .av:hover,.wall .av.in{background-image:url(creators.webp)}
 .wall .av.in{box-shadow:inset 0 0 0 2px var(--bright)}
 .wall .num{display:grid;place-items:center;background:var(--gold);color:var(--on);font:400 clamp(16px,2.4vw,40px)/1 var(--disp)}
 @media(min-width:600px){.wall{grid-template-columns:repeat(22,minmax(0,1fr))}.wall .num{grid-column:span 3}}
@@ -81,10 +81,10 @@ h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05}
 .nums dt,.tots dt{color:var(--dim);line-height:1.3}
 .nums dd{font:400 clamp(1.9rem,2.9vw,2.7rem)/1.15 var(--disp);color:var(--bright)}
 .faces{display:flex;flex-wrap:wrap;gap:4px}
-.faces .av{width:36px;border-radius:4px;font-size:17px;background-image:url(assets/kol-stats/creators-gold.webp)}
+.faces .av{width:36px;border-radius:4px;font-size:17px;background-image:url(creators-gold.webp)}
 .faces .av{background-color:var(--bg)}
 .intro h1 span{white-space:nowrap}
-.faces .av:hover{background-image:url(assets/kol-stats/creators.webp)}
+.faces .av:hover{background-image:url(creators.webp)}
 .go{justify-self:start}
 @media(min-width:1000px){.proj{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) auto;align-items:center}.faces{grid-column:1/3}.go{grid-row:1;grid-column:3}}
 .old{padding:clamp(32px,4.4vw,64px) var(--gut)}
@@ -169,8 +169,8 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
   <div class="row"><a class="btn gold" id="send" target="_blank" rel="noopener">Send on Telegram</a><button class="btn" id="copy" type="button">Copy list</button><button class="btn" id="clear" type="button">Clear</button><button class="btn" id="close" type="button">Close</button></div>
 </div></dialog>
 
-<script src="assets/kol-stats/creators.js"></script>
-<script src="assets/kol-stats/projects.js"></script>
+<script src="creators.js"></script>
+<script src="projects.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);

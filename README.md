@@ -13,7 +13,7 @@ One website, six pages. Plain HTML, CSS and JavaScript, no build step. Vercel pu
 
 ## What to edit
 
-- Menu links: `assets/site/nav.js`
-- Client results, KOL posts and collabs: `assets/kol-stats/projects.js`
-- Creator list: `assets/kol-stats/creators.js`
-- Posts, Spaces and game nights on KOL management: `assets/kol-management/site.js`
+- Menu links: `nav.js`
+- Client results, KOL posts and collabs: `projects.js`
+- Creator list: `creators.js`
+- Posts, Spaces and game nights on KOL management: `site.js`
