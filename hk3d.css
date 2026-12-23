@@ -46,7 +46,7 @@
 
 /* ---------- Portfolio site ---------- */
 @media (min-width:881px){
-  .hk3d section.hero{min-height:calc(100vh - 74px);min-height:calc(100svh - 74px);align-items:center}
+  .hk3d section.hero{min-height:calc(100vh - var(--hk-bar,74px));min-height:calc(100svh - var(--hk-bar,74px));align-items:center}
   .hk3d section.hero:has(>.hero-grid){display:flex}
   .hk3d .hero>.hero-grid{width:100%}
 }
@@ -64,7 +64,9 @@
 
 @media (max-width:430px){.hk3d .nav-cta{white-space:nowrap;margin-left:0}}
 
-/* ---------- Mini site ---------- */
+@media (max-width:760px){.hk3d .hk-head>.sec-eyebrow:first-child{grid-row:1;align-self:end}}
+
+/* ---------- Stats and pricing ---------- */
 @media (min-width:1300px){.hk3d .hero:has(>.hero-text){grid-template-columns:minmax(0,1fr) 420px;margin-right:-110px}}
 .bg-glow~.hk-canvas,.hk-canvas:has(~.bg-glow){z-index:-1}
 .hk3d-live section.contact:has(.visual){background:radial-gradient(500px 300px at 100% 0%,rgba(201,162,39,.16),transparent 70%)}
